@@ -45,4 +45,7 @@ This function works just like the default `input()` function except for when it 
 
 ### pythonHelper.modifiedTools.Input().addFunction(name, function)
 
-This will allow you to add to a list of names and functions. This list will be iterated over when calling the `pythonHelper.modifiedTools.Input().input(*args)`.
+This will allow you to add to a list of names and functions. This list will be iterated over when calling the ``pythonHelper.modifiedTools.Input().input(*args)``.
+
+***
+
