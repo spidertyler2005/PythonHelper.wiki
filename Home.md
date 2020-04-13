@@ -13,3 +13,5 @@ try:
 ***
 
 ## [PythonHelper.Clock](https://github.com/spidertyler2005/PythonHelper/wiki/PythonHelper.Clock-module)
+
+## [PythonHelper.modifiedTools](https://github.com/spidertyler2005/PythonHelper/wiki/PythonHelper.modifiedTools-module)
