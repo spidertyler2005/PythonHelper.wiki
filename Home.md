@@ -10,4 +10,4 @@ The first step is to open your command line. Then you should enter the following
 try:
 > py -m pip install -i https://test.pypi.org/simple/ PythonHelper-spidertyler2005
 
-## PythonHelper.Clock
+## [PythonHelper.Clock](https://github.com/spidertyler2005/PythonHelper/wiki/PythonHelper.Clock-module)
