@@ -1,5 +1,5 @@
 # Welcome to the PythonHelper wiki!
-In this wiki, you will learn about how to use PythonHelper in your project.
+In this wiki, you will learn how to use PythonHelper in your project.
 
 ## How to install
 
